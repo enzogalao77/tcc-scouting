@@ -1,0 +1,6 @@
+data/raw/laliga_events.csv
+outputs/plots/PETROBRAS PDFs/
+__pycache__/
+*.pyc
+.env
+.claude/

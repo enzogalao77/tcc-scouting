@@ -1,0 +1,849 @@
+player_id,player_name,birth_year,last_season_year,age_at_last_season
+6757.0,Aarón Martín Caricol,1997.0,2021,24.0
+27092.0,Abdoul Karim Yoda,2000.0,2016,16.0
+3292.0,Abdoulaye Doucouré,1993.0,2016,23.0
+6192.0,Abel Enrique Aguilar Tapia,1985.0,2013,28.0
+27148.0,Abraham González Casanova,1985.0,2016,31.0
+6847.0,Adalberto Peñaranda Maestre,1997.0,2018,21.0
+27482.0,Aderllan Leandro de Jesus Santos,1989.0,2016,27.0
+3253.0,Adil Rami,1985.0,2017,32.0
+8264.0,Adnane Tighadouini,1992.0,2016,24.0
+22102.0,Adriano Correia Claro,1984.0,2016,32.0
+26652.0,Adrián Colunga Pérez,1984.0,2014,30.0
+11539.0,Adrián Embarba Blázquez,1992.0,2020,28.0
+6557.0,Adrián González Morales,1988.0,2018,30.0
+6735.0,Adrián López Álvarez,1988.0,2021,33.0
+6935.0,Adrián Marín Gómez,1997.0,2021,24.0
+23344.0,Aitor Fernández Abarisketa,1991.0,2021,30.0
+26437.0,Albert Crusat Domene,1982.0,2011,29.0
+26638.0,Alberto Botía Rabasco,1989.0,2013,24.0
+6879.0,Alberto Bueno Calvo,1988.0,2015,27.0
+6674.0,Alberto De La Bella Madureño,,2018,
+26728.0,Alberto Facundo Costa,1985.0,2013,28.0
+11537.0,Alberto García Cabrera,1985.0,2016,31.0
+26107.0,Alberto Lopo García,1980.0,2016,36.0
+26633.0,Alberto Lora Ramos,1987.0,2016,29.0
+26188.0,Alberto Marcos Rey,1974.0,2010,36.0
+26690.0,Alberto Mateus Contreiras Gonçalves,1953.0,2016,63.0
+3515.0,Alberto Moreno Pérez,1992.0,2021,29.0
+25893.0,Alberto Rivera Pizarro,1978.0,2014,36.0
+24520.0,Alberto Zapater Arjol,1985.0,2008,23.0
+6400.0,Aleix Vidal Parreu,1989.0,2020,31.0
+6869.0,Alejandro Arribas Garrido,1989.0,2017,28.0
+23806.0,Alejandro Bergantiños García,1985.0,2017,32.0
+6924.0,Alejandro Gálvez Jimena,1989.0,2019,30.0
+23994.0,Alejandro Menéndez Díez,1991.0,2016,25.0
+11538.0,Alejandro Moreno Lopera,1979.0,2021,42.0
+32185.0,Alejandro Remiro Gargallo,1995.0,2021,26.0
+27239.0,Aleksandar Pantić,1978.0,2016,38.0
+6926.0,Alen Halilović,1996.0,2018,22.0
+27053.0,Alexandre Dimitri Song-Billong,1987.0,2014,27.0
+3385.0,Alexis Alejandro Sánchez Sánchez,1988.0,2014,26.0
+6614.0,Alexis Ruano Delgado,1985.0,2018,33.0
+6737.0,Alfonso Pedraza Sag,1996.0,2019,23.0
+5671.0,Alfred John Momar N''Diaye,,2016,
+23761.0,Alhassane Bangoura,1992.0,2016,24.0
+18882.0,Aliaksandr Hleb,1981.0,2009,28.0
+3991.0,Allan Romeo Nyom,1988.0,2021,33.0
+3379.0,Alphonse Areola,1993.0,2016,23.0
+6709.0,Anaitz Arbilla Zabala,1987.0,2020,33.0
+6699.0,Ander Capa Rodríguez,1992.0,2021,29.0
+24236.0,Ander Guevara Lajo,1997.0,2021,24.0
+3606.0,Ander Herrera Agüera,1989.0,2014,25.0
+6388.0,Ander Iturraspe Derteano,1989.0,2020,31.0
+25764.0,Anderson Luis de Carvalho,1990.0,2009,19.0
+19757.0,Anderson Luís de Souza,1977.0,2008,31.0
+26031.0,Andoni Iraola Sagarna,1982.0,2013,31.0
+6890.0,Andreu Fontàs Prat,1989.0,2018,29.0
+10802.0,André Filipe Tavares Gomes,1993.0,2018,25.0
+8697.0,Andrés Eduardo Fernández Moreno,1986.0,2017,31.0
+5216.0,Andrés Iniesta Luján,1984.0,2018,34.0
+25946.0,Andrés Palop Cervera,1973.0,2013,40.0
+30756.0,Anssumane Fati,2002.0,2021,19.0
+5487.0,Antoine Griezmann,1991.0,2021,30.0
+27522.0,Antolín Alcáraz Viveros,1982.0,2016,34.0
+6654.0,Antonio Adán Garrido,1987.0,2018,31.0
+27144.0,Antonio Amaya Carazo,1983.0,2016,33.0
+6663.0,Antonio Barragán Fernández,1985.0,2021,36.0
+26234.0,Antonio Galdeano Benítez,1984.0,2013,29.0
+6784.0,Antonio García Aranda,2000.0,2021,21.0
+26077.0,Antonio Jesús Vázquez Muñoz,1980.0,2009,29.0
+24086.0,Antonio José Raillo Arenas,1991.0,2020,29.0
+26118.0,Antonio López Guerrero,1981.0,2012,31.0
+6675.0,Antonio Manuel Luna Rodríguez,1991.0,2019,28.0
+26070.0,Antonio Rodríguez Martínez,1979.0,2016,37.0
+5588.0,Antonio Rukavina,1984.0,2018,34.0
+26064.0,Antonio Tomás González,1985.0,2011,26.0
+27111.0,António Alberto Bastos Pimparel,1982.0,2016,34.0
+11094.0,Arda Turan,1987.0,2017,30.0
+26121.0,Ariel Miguel Santiago Ibagaza,1976.0,2010,34.0
+6394.0,Aritz Aduriz Zubeldia,1981.0,2019,38.0
+6679.0,Aritz Elustondo Irribaria,1994.0,2019,25.0
+8522.0,Armindo Tué Na Bangna,1994.0,2016,22.0
+6880.0,Arnaldo Antonio Sanabria Ayala,1996.0,2021,25.0
+27335.0,Arthur Etienne Boka,1983.0,2016,33.0
+11392.0,Arthur Henrique Ramos de Oliveira Melo,1996.0,2020,24.0
+8206.0,Arturo Erasmo Vidal Pardo,1987.0,2020,33.0
+6671.0,Asier Illarramendi Andonegi,1990.0,2019,29.0
+10763.0,Asier Riesgo Unamuno,1983.0,2019,36.0
+19668.0,Augusto Matías Fernández,1986.0,2021,35.0
+4406.0,Aymen Abdennour,1989.0,2017,28.0
+4353.0,Aymeric Laporte,1994.0,2018,24.0
+26147.0,Ayoze Díaz Díaz,1982.0,2013,31.0
+8440.0,Aythami Artiles Oliva,1986.0,2017,31.0
+6648.0,Aïssa Mandi,1991.0,2021,30.0
+27483.0,Benoît Trémoulinas,1985.0,2016,31.0
+6573.0,Bernardo José Espinosa Zúñiga,1989.0,2020,31.0
+6396.0,Beñat Etxebarria Urkiaga,1987.0,2019,32.0
+4913.0,Bojan Krkíc Pérez,1990.0,2011,21.0
+26736.0,Borja Ekiza Imaz,1988.0,2016,28.0
+11294.0,Borja Fernández Fernández,1981.0,2019,38.0
+6566.0,Borja González Tomás,1992.0,2019,27.0
+11391.0,Borja Iglesias Quintas,1993.0,2021,28.0
+21147.0,Borja Mayoral Moya,1997.0,2020,23.0
+25986.0,Borja Oubiña Meléndez,1982.0,2014,32.0
+6997.0,Borja Valero Iglesias,1993.0,2012,19.0
+23833.0,Borja Viguera Manzanares,1987.0,2016,29.0
+6799.0,Brais Méndez Portela,1997.0,2021,24.0
+6872.0,Bruno González Cabrera,1990.0,2021,31.0
+3095.0,Bruno Saltor Grau,1980.0,2011,31.0
+22819.0,Bruno Soriano Llido,1984.0,2020,36.0
+27656.0,Carl Medjani,1985.0,2017,32.0
+13599.0,Carles Aleña Castillo,1998.0,2021,23.0
+7577.0,Carles Planas Antolínez,1991.0,2018,27.0
+20125.0,Carles Puyol i Saforcada,1978.0,2014,36.0
+5560.0,Carlos Alberto Vela Garrido,1977.0,2017,40.0
+26022.0,Carlos Andrés Diogo Enseñat,1983.0,2011,28.0
+5688.0,Carlos Arturo Bacca Ahumada,1986.0,2021,35.0
+23848.0,Carlos Carmona Bonet,1987.0,2016,29.0
+24173.0,Carlos Castro García,1995.0,2017,22.0
+26087.0,Carlos Gurpegi Nausia,1980.0,2016,36.0
+5539.0,Carlos Henrique Casimiro,1992.0,2021,29.0
+20127.0,Carlos Marchena López,1979.0,2013,34.0
+6856.0,Carlos Martín Vigaray,1994.0,2019,25.0
+8724.0,Carlos Martínez Díez,1986.0,2017,31.0
+26522.0,Carlos Reina Aranda,1980.0,2013,33.0
+6583.0,Carlos Soler Barragán,1997.0,2021,24.0
+5582.0,Celso Borges Mora,1988.0,2018,30.0
+6707.0,Charles Días Barbosa de Oliveira,1984.0,2020,36.0
+3601.0,Charly Musonda Junior,1969.0,2017,48.0
+3084.0,Christian Atsu Twasam,1992.0,2016,24.0
+20150.0,Christian Bjørnshøj Poulsen,1980.0,2008,28.0
+24075.0,Christian Fernández Salas,1985.0,2014,29.0
+7788.0,Ciro Immobile,1990.0,2016,26.0
+4691.0,Claudio Andrés Bravo Muñoz,1984.0,2021,37.0
+6600.0,Claudio Beauvue,1988.0,2018,30.0
+18904.0,Claudio Matías Kranevitter,1993.0,2017,24.0
+6826.0,Clément Lenglet,1995.0,2021,26.0
+6351.0,Cristhian Ricardo Stuani Curbelo,1986.0,2019,33.0
+26212.0,Cristian Hidalgo González,1983.0,2011,28.0
+6582.0,Cristian Portugués Manzanera,1992.0,2021,29.0
+6658.0,Cristian Tello Herrera,1991.0,2021,30.0
+7158.0,Cristiano Biraghi,1992.0,2016,24.0
+11634.0,Cristiano Piccini,1992.0,2019,27.0
+5207.0,Cristiano Ronaldo dos Santos Aveiro,1985.0,2018,33.0
+6862.0,Cédric Bakambu,1991.0,2018,27.0
+3957.0,César Azpilicueta Tanco,1989.0,2010,21.0
+26044.0,César González Navas,1980.0,2009,29.0
+25917.0,César Sánchez Domínguez,1971.0,2011,40.0
+25896.0,Damià Abella Pérez,1982.0,2014,32.0
+6627.0,Damián Nicolás Suárez Suárez,1988.0,2021,33.0
+6932.0,Dani Castellano Betancor,1987.0,2018,31.0
+26496.0,Daniel Alberto Díaz,1986.0,2013,27.0
+4324.0,Daniel Alves da Silva,1983.0,2016,33.0
+26029.0,Daniel Aranzubia Aguado,1979.0,2013,34.0
+40822.0,Daniel Arnaud N''Di,,2016,
+5721.0,Daniel Carvajal Ramos,1970.0,2020,50.0
+6697.0,Daniel Ceballos Fernández,1978.0,2017,39.0
+26441.0,Daniel Estrada Agirrezablaga,1987.0,2014,27.0
+6825.0,Daniel Filipe Martins Carriço,1988.0,2020,32.0
+6775.0,Daniel García Carrillo,1990.0,2021,31.0
+26110.0,Daniel Jarque Gonzalez,1991.0,2009,18.0
+6595.0,Daniel Parejo Muñoz,1996.0,2021,25.0
+6797.0,Daniel Wass,1989.0,2021,32.0
+6827.0,Daniele Bonera,1981.0,2016,35.0
+10037.0,Danilo Barbosa da Silva,1996.0,2016,20.0
+3063.0,Danilo Luiz da Silva,1991.0,2016,25.0
+11501.0,Darwin Daniel Machís Marcano,1993.0,2021,28.0
+20128.0,David Albelda Aliqués,1977.0,2013,36.0
+26248.0,David Barral Torres,1983.0,2017,34.0
+25956.0,David Castedo Escudero,1974.0,2008,34.0
+25994.0,David Cortés Caballero,1979.0,2012,33.0
+6927.0,David García Santana,1982.0,2018,36.0
+3064.0,David Josué Jiménez Silva,1986.0,2010,24.0
+6776.0,David Juncà Reñé,1993.0,2020,27.0
+25869.0,David López Moreno,1982.0,2011,29.0
+6754.0,David López Silva,1989.0,2020,31.0
+26012.0,David Navarro Pedrós,1980.0,2016,36.0
+6702.0,David Rodríguez Lombán,1987.0,2018,31.0
+7906.0,David Simón Rodríguez Santana,1988.0,2016,28.0
+6722.0,David Soria Solís,1993.0,2021,28.0
+12737.0,David Villa Sánchez,1981.0,2014,33.0
+6669.0,David Zurutuza Veillet,1986.0,2019,33.0
+5186.0,Denis Cheryshev,1990.0,2021,31.0
+6609.0,Denis Suárez Fernández,1994.0,2021,27.0
+25134.0,Deyverson Brum Silva Acosta,1991.0,2021,30.0
+27345.0,Didier Digard,1986.0,2016,30.0
+19294.0,Diego Alberto Milito,1979.0,2008,29.0
+25144.0,Diego Alves Carreira,1985.0,2017,32.0
+16539.0,Diego Antonio Reyes Rosales,1998.0,2017,19.0
+3366.0,Diego Carlos Santos Silva,1993.0,2021,28.0
+26252.0,Diego Castro Giménez,1985.0,2015,30.0
+26623.0,Diego Daniel Colotto,1981.0,2014,33.0
+26199.0,Diego Forlán Corazo,1979.0,2011,32.0
+6713.0,Diego Javier Llorente Ríos,1993.0,2020,27.0
+6768.0,Diego López Rodríguez,1981.0,2020,39.0
+26781.0,Diego Mainz García,1987.0,2016,29.0
+23843.0,Diego Mariño Villar,1990.0,2016,26.0
+26060.0,Diego Rivas Gutiérrez,1980.0,2011,31.0
+5249.0,Diego Roberto Godín Leal,1986.0,2019,33.0
+5198.0,Diego da Silva Costa,1988.0,2021,33.0
+24683.0,Diego Ángel Capel Trinidad,1988.0,2011,23.0
+4546.0,Dimitri Foulquier,1993.0,2021,28.0
+6603.0,Dimitrios Siovas,1988.0,2021,33.0
+10881.0,Diogo José Rosário Gomes Figueiras,1991.0,2016,25.0
+6634.0,Djené Dakonam Ortega,1991.0,2021,30.0
+18608.0,Dmytro Chygrynskiy,1986.0,2010,24.0
+26238.0,Domingo Cisma González,1982.0,2015,33.0
+26146.0,Dudú Aouate,1977.0,2013,36.0
+8419.0,Duje Čop,1990.0,2019,29.0
+6886.0,Dídac Vilá Rosselló,1989.0,2020,31.0
+26387.0,Edgar Antonio Méndez Ortega,1991.0,2021,30.0
+6769.0,Edinaldo Gomes Pereira,1988.0,2020,32.0
+16723.0,Egor Filipenko,1988.0,2016,28.0
+11270.0,Eiður Smári Guðjohnsen,1978.0,2009,31.0
+10798.0,Eliseu Pereira dos Santos,1983.0,2013,30.0
+23522.0,Emerson Aparecido Leite de Souza Junior,1999.0,2021,22.0
+11813.0,Emiliano Buendía,1996.0,2016,20.0
+17054.0,Emiliano Daniel Velázquez Maldonado,1994.0,2019,25.0
+13581.0,Emilio Nsue López,1989.0,2013,24.0
+6386.0,Eneko Bóveda Altube,1988.0,2018,30.0
+6760.0,Enes Ünal,1997.0,2021,24.0
+5741.0,Enzo Nicolás Pérez,1986.0,2017,31.0
+16456.0,Enzo Pablo Roco Roco,1992.0,2016,24.0
+3324.0,Eric Bertrand Bailly,1994.0,2016,22.0
+20177.0,Eric-Sylvain Bilal Abidal,1979.0,2013,34.0
+6770.0,Esteban Félix Granero Molina,1987.0,2019,32.0
+25916.0,Ewerthon Henrique de Souza,1981.0,2010,29.0
+6891.0,Ezequiel Marcelo Garay,1986.0,2020,34.0
+20321.0,Fabio Celestini,1975.0,2010,35.0
+7105.0,Fabián Ariel Orellana Valenzuela,1986.0,2021,35.0
+6655.0,Fabián Ruiz Peña,1973.0,2018,45.0
+6830.0,Facundo Sebastián Roncaglia,1987.0,2021,34.0
+5724.0,Fayçal Fajr,1988.0,2018,30.0
+6349.0,Federico Julián Fazio,1987.0,2016,29.0
+6728.0,Federico Nicolás Cartabia,1993.0,2018,25.0
+6844.0,Federico Ricca Rostagnol,1994.0,2017,23.0
+6773.0,Federico Santiago Valverde Dipetta,1998.0,2021,23.0
+7781.0,Felipe Salvador Caicedo Corozo,1988.0,2017,29.0
+26028.0,Fernando Amorebieta Mardaras,1985.0,2013,28.0
+19431.0,Fernando Damián Tissone,1986.0,2016,30.0
+16003.0,Fernando Francisco Reges,1987.0,2021,34.0
+6382.0,Fernando José Torres Sanz,1974.0,2018,44.0
+3486.0,Fernando Llorente Torres,1984.0,2016,32.0
+26249.0,Fernando Miguel Fernández Escribano,1979.0,2010,31.0
+6913.0,Fernando Navarro i Corbacho,1982.0,2018,36.0
+6629.0,Fernando Pacheco Flores,1992.0,2021,29.0
+26036.0,Fernando Rubén Gago,1986.0,2013,27.0
+26435.0,Fernando Soriano Marco,1979.0,2015,36.0
+26201.0,Fernando Varela Ramos,1979.0,2010,31.0
+26102.0,Ferrán Corominas Telechea,1983.0,2015,32.0
+6320.0,Filipe Luís Kasmirski,1985.0,2019,34.0
+26083.0,Florent Sinama-Pongolle,1984.0,2011,27.0
+3093.0,Florian Grégoire Claude Lejeune,1991.0,2021,30.0
+186264.0,Foued Kadir,1983.0,2016,33.0
+3478.0,Francesc Fàbregas i Soler,1987.0,2014,27.0
+6402.0,Francisco Alcácer García,1988.0,2021,33.0
+22390.0,Francisco António Machado Mota de Castro Trincão,1999.0,2021,22.0
+6706.0,Francisco Casilla Cortés,1986.0,2016,30.0
+5577.0,Francisco Guillermo Ochoa Magaña,1985.0,2017,32.0
+26144.0,Francisco Javier Casquero Paredes,1976.0,2012,36.0
+26170.0,Francisco Javier Chica Torres,1985.0,2013,28.0
+26035.0,Francisco Javier Yeste Navarro,1933.0,2010,77.0
+26615.0,Francisco Jesús Pérez Malia,1981.0,2012,31.0
+6865.0,Francisco José Molinero Calderón,1985.0,2016,31.0
+11304.0,Francisco José Olivas Alba,1988.0,2020,32.0
+27251.0,Francisco José Perdomo Borges,1994.0,2016,22.0
+30454.0,Francisco José Sánchez Rodríguez,1996.0,2016,20.0
+25707.0,Francisco Manuel Rico Castro,1990.0,2017,27.0
+26797.0,Francisco Medina Luna,1981.0,2016,35.0
+24132.0,Francisco Miguel Varela Martín,1926.0,2016,90.0
+24578.0,Francisco Montañés Claverías,1986.0,2016,30.0
+25900.0,Francisco Peña Romero,1978.0,2011,33.0
+6873.0,Francisco Portillo Soler,1990.0,2019,29.0
+25874.0,Francisco Puñal Martínez,1990.0,2014,24.0
+4926.0,Francisco Román Alarcón Suárez,1992.0,2021,29.0
+6719.0,Franco Damián Vázquez,1989.0,2020,31.0
+8118.0,Frenkie de Jong,1997.0,2021,24.0
+25960.0,Frédéric Oumar Kanouté,1977.0,2012,35.0
+25919.0,Gabriel Alejandro Milito,1980.0,2011,31.0
+6597.0,Gabriel Appelt Pires,1993.0,2018,25.0
+6746.0,Gabriel Armando de Abreu,1990.0,2021,31.0
+6384.0,Gabriel Fernández Arenas,1983.0,2018,35.0
+6399.0,Gareth Frank Bale,1989.0,2020,31.0
+16453.0,Gary Alexis Medel Soto,1987.0,2013,26.0
+6589.0,Geoffrey Kondogbia,1993.0,2021,28.0
+3726.0,Gerard Deulofeu Lázaro,1994.0,2018,24.0
+6766.0,Gerard Moreno Balaguero,1992.0,2021,29.0
+5213.0,Gerard Piqué Bernabéu,1987.0,2021,34.0
+7161.0,Germán Alejandro Pezzella,1991.0,2017,26.0
+27305.0,Germán Darío Lux,1982.0,2017,35.0
+24134.0,Germán Sánchez Barahona,1986.0,2021,35.0
+6694.0,Gerónimo Rulli,1992.0,2019,27.0
+15774.0,Gianluca Zambrotta,1977.0,2008,31.0
+5987.0,Giovani dos Santos Ramírez,1989.0,2015,26.0
+17797.0,Giovanni van Bronckhorst,1975.0,2007,32.0
+7141.0,Giuseppe Rossi,1987.0,2016,29.0
+3087.0,Gnégnéri Yaya Touré,1983.0,2010,27.0
+6740.0,Gonzalo Castro Irizábal,1984.0,2018,34.0
+26073.0,Gonzalo Colsa Albendea,1977.0,2012,35.0
+6712.0,Gonzalo Escalante,1993.0,2020,27.0
+5497.0,Gonzalo Gerardo Higuaín,1987.0,2013,26.0
+25931.0,Gonzalo Javier Rodríguez,1984.0,2012,28.0
+11669.0,Gonzalo Julián Melero Manzanares,1994.0,2021,27.0
+4367.0,Gonçalo Manuel Ganchinho Guedes,1996.0,2021,25.0
+12191.0,Gorka Elustondo Urkola,1987.0,2016,29.0
+6576.0,Gorka Iraizoz Moreno,1981.0,2018,37.0
+3637.0,Grzegorz Krychowiak,1990.0,2016,26.0
+26780.0,Guilherme Magdalena Siqueira,1986.0,2016,30.0
+26221.0,Gustavo Adolfo Munúa Vera,1978.0,2013,35.0
+6794.0,Gustavo Daniel Cabral Cáceres,1985.0,2018,33.0
+26396.0,Hedwiges Maduro,1985.0,2013,28.0
+27349.0,Heiko Westermann,1983.0,2016,33.0
+26647.0,Henok Goitom,1984.0,2016,32.0
+15743.0,Henrik Larsson,1971.0,2006,35.0
+25358.0,Henrique Adriano Buss,1986.0,2011,25.0
+6838.0,Hernán Arsenio Pérez González,1983.0,2019,36.0
+15805.0,Hernán Daniel Santana Trujillo,1990.0,2018,28.0
+26651.0,Hernán Darío Bernardello,1986.0,2011,25.0
+26494.0,Hernán Darío Pellerano,1984.0,2014,30.0
+6805.0,Hugo Mallo Novegil,1991.0,2021,30.0
+20064.0,Hugo Miguel Almeida Costa Lopes,1986.0,2016,30.0
+5573.0,Héctor Alfredo Moreno Herrera,1990.0,2019,29.0
+10754.0,Héctor Hernández Ortega,1991.0,2016,25.0
+17304.0,Héctor Junior Firpo Adames,1996.0,2021,25.0
+5217.0,Iago Aspas Juncal,1987.0,2021,34.0
+6662.0,Iago Herrerín Buisán,1988.0,2019,31.0
+6617.0,Ibai Gómez Pérez,1989.0,2019,30.0
+4891.0,Ibrahim Afellay,1986.0,2014,28.0
+26103.0,Idriss Carlos Kameni,1984.0,2017,33.0
+8234.0,Ignacio Camacho Barnola,1990.0,2017,27.0
+18925.0,Ignacio Cases Mora,1987.0,2017,30.0
+3498.0,Ignacio Monreal Eraso,1986.0,2021,35.0
+25892.0,Ignacio Pérez Santamaría,1980.0,2014,34.0
+26034.0,Igor Gabilondo del Campo,1979.0,2011,32.0
+6676.0,Igor Zubeldia Elorza,1997.0,2021,24.0
+23930.0,Ikechukwu Uche,1984.0,2016,32.0
+11179.0,Iker Casillas Fernández,1981.0,2015,34.0
+6842.0,Iker Muniain Goñi,1992.0,2021,29.0
+6677.0,Imanol Agirretxe Arruti,1987.0,2016,29.0
+25978.0,Iriney Santos Da Silva,1981.0,2013,32.0
+6918.0,Isaac Ajayi Success,1996.0,2016,20.0
+24263.0,Ismael López Blanco,1983.0,2017,34.0
+5470.0,Ivan Rakitić,1988.0,2021,33.0
+25952.0,Ivica Dragutinovic,1975.0,2010,35.0
+6610.0,Iván Cuéllar Sacristán,1984.0,2020,36.0
+26105.0,Iván De la Peña López,1990.0,2009,19.0
+15584.0,Iván Helguera Bujía,1975.0,2008,33.0
+8801.0,Iván López Mendoza,1993.0,2016,23.0
+6778.0,Iván Ramis Barrios,1984.0,2019,35.0
+26055.0,Iván Sánchez Rico Soto,1980.0,2013,33.0
+25894.0,Iñaki Descarga Retegi,1976.0,2008,32.0
+26084.0,Iñaki Lafuente Sancha,1976.0,2009,33.0
+6393.0,Iñaki Williams Arthuer,1994.0,2021,27.0
+17622.0,Jackson Arley Martínez Valencia,1993.0,2016,23.0
+6925.0,Jairo Samperio Bustara,1993.0,2018,25.0
+5695.0,James David Rodríguez Rubio,1991.0,2017,26.0
+6378.0,Jan Oblak,1993.0,2021,28.0
+8652.0,Jasper Cillessen,1989.0,2021,32.0
+6898.0,Jaume Doménech Sánchez,1990.0,2021,31.0
+6828.0,Jaume Vicent Costa Jordá,1988.0,2020,32.0
+26002.0,Javad Nekounam,1980.0,2012,32.0
+5506.0,Javier Alejandro Mascherano,1984.0,2018,34.0
+26169.0,Javier Camuñas Gallego,1980.0,2013,33.0
+6606.0,Javier Eraso Goñi,1990.0,2020,30.0
+6751.0,Javier Fuego Martínez,1984.0,2018,34.0
+26448.0,Javier Garrido Behovide,1985.0,2016,31.0
+11542.0,Javier Guerra Rodríguez,1982.0,2016,34.0
+6791.0,Javier López Rodríguez,1988.0,2020,32.0
+9399.0,Javier Martínez Aginaga,1988.0,2012,24.0
+24783.0,Javier Márquez Moreno,1986.0,2016,30.0
+26429.0,Javier Paredes Arango,1982.0,2013,31.0
+25962.0,Javier Pedro Saviola Fernández,1981.0,2007,26.0
+25937.0,Javier Rodríguez Venta,1975.0,2012,37.0
+26753.0,Javier Varas Herrera,1982.0,2017,35.0
+4498.0,Jean-Sylvain Claude Babin,1986.0,2017,31.0
+5678.0,Jefferson Andrés Lerma Solís,1994.0,2018,24.0
+26624.0,Jeffren Isaac Suárez Bermúdez,1988.0,2011,23.0
+6585.0,Jeison Fabián Murillo Cerón,1992.0,2021,29.0
+6934.0,Jerónimo Figueroa Cabrera,1982.0,2017,35.0
+3990.0,Jesé Rodríguez Ruiz,1993.0,2019,26.0
+4788.0,Jesús Gámez Duarte,1985.0,2016,31.0
+6821.0,Jesús Navas González,1996.0,2021,25.0
+20134.0,Joan Capdevila Méndez,1978.0,2013,35.0
+6701.0,Joan Jordán Moreno,1994.0,2021,27.0
+26211.0,Joan Verdú Fernández,1983.0,2016,33.0
+22020.0,Joaquín Fernández Moreno,1996.0,2021,25.0
+24138.0,Joaquín José Marín Ruiz,1989.0,2021,32.0
+6923.0,Joaquín Navarro Jiménez,1990.0,2021,31.0
+6651.0,Joaquín Sánchez Rodríguez,1981.0,2021,40.0
+5691.0,Johan Andrés Mojica Palacio,1992.0,2021,29.0
+6038.0,John Guidetti,1992.0,2019,27.0
+26764.0,Jon Ansotegi Gorostola,1982.0,2016,34.0
+26788.0,Jon Aurtenetxe Borde,1992.0,2015,23.0
+6930.0,Jonathan Calleri,1993.0,2021,28.0
+6802.0,Jonathan Castro Otto,1994.0,2018,24.0
+11730.0,Jonathan Cristian Silva,1994.0,2020,26.0
+26288.0,Jonathan Javier Rodríguez Portillo,1993.0,2016,23.0
+6581.0,Jonathan Rodríguez Menéndez,1991.0,2021,30.0
+25955.0,Jonathan Sesma González,1978.0,2010,32.0
+10755.0,Jonathan Viera Ramos,1989.0,2018,29.0
+6357.0,Jonathan dos Santos Ramírez,1990.0,2017,27.0
+8584.0,Jonathas Cristian de Jesus,1989.0,2016,27.0
+25997.0,Jonás Manuel Gutiérrez,1983.0,2016,33.0
+5211.0,Jordi Alba Ramos,1989.0,2021,32.0
+6652.0,Jordi Amat Maas,1992.0,2019,27.0
+26686.0,Jordi Codina Rodríguez,1982.0,2014,32.0
+26801.0,Jordi Figueras Montel,1987.0,2016,29.0
+11302.0,Jordi Masip López,1981.0,2021,40.0
+27123.0,Jordi Xumetra Feliu,1985.0,2016,31.0
+6672.0,Jorge Andújar Moreno,1987.0,2021,34.0
+6624.0,Jorge Franco Alviz,1993.0,2019,26.0
+26025.0,Jorge López Montaña,1978.0,2011,33.0
+8818.0,Jorge Meré Pérez,1997.0,2016,19.0
+11676.0,Jorge Miramón Santagertrudis,1989.0,2021,32.0
+6630.0,Jorge Molina Vidal,1982.0,2021,39.0
+11677.0,Jorge Pulido Mayoral,1991.0,2021,30.0
+5199.0,Jorge Resurrección Merodio,1992.0,2021,29.0
+25948.0,Jose Luis Martí Soler,1975.0,2013,38.0
+25920.0,Jose María Movilla Cubero,1975.0,2013,38.0
+26191.0,Joseba Llorente Etxarri,1979.0,2013,34.0
+6605.0,Joseba Zaldúa Bengoetxea,1992.0,2020,28.0
+27342.0,Josep Señé Escudero,1991.0,2020,29.0
+24453.0,Josip Radošević,1994.0,2016,22.0
+18407.0,José Alberto Cañas Ruiz Herrera,1976.0,2016,40.0
+5563.0,José Andrés Guardado Hernández,1997.0,2021,24.0
+11543.0,José Antonio Dorado Ramírez,1987.0,2016,29.0
+24149.0,José Antonio García Rabasco,1986.0,2016,30.0
+23816.0,José Antonio Reyes Calderón,1985.0,2017,32.0
+25992.0,José Carlos de Araújo Nunes,1977.0,2012,35.0
+25910.0,José Edmílson Gomes de Moraes,1976.0,2011,35.0
+26222.0,José Eduardo Rosa Vale de Castro,1986.0,2016,30.0
+5202.0,José Ignacio Fernández Iglesias,1957.0,2021,64.0
+11298.0,José Ignacio Martínez García,1989.0,2021,32.0
+9462.0,José Ignacio Peleteiro Ramallo,1991.0,2021,30.0
+26226.0,José Javier Barkero Saludes,1979.0,2013,34.0
+6580.0,José Luis García del Pozo,1991.0,2020,29.0
+6596.0,José Luis Gayà Peña,1995.0,2021,26.0
+6668.0,José Luis Morales Nogales,1987.0,2021,34.0
+3265.0,José Luis Sanmartín Mato,1990.0,2021,31.0
+26612.0,José Manuel Casado Bizcocho,1986.0,2015,29.0
+26653.0,José Manuel Flores Moreno,1987.0,2012,25.0
+26436.0,José Manuel Jiménez Ortiz,1981.0,2015,34.0
+6870.0,José Manuel Jurado Marín,1986.0,2018,32.0
+26005.0,José Manuel Pinto Colorado,1975.0,2014,39.0
+25924.0,José Maria Gutiérrez Hernández,1976.0,2010,34.0
+5248.0,José Martín Cáceres Silva,1903.0,2012,109.0
+7029.0,José María Callejón Bueno,1987.0,2013,26.0
+5259.0,José María Giménez de Vargas,1924.0,2021,97.0
+23970.0,José María Martín-Bejarano Serrano,2002.0,2021,19.0
+5542.0,José Paulo Bezzera Maciel Júnior,1976.0,2018,42.0
+26607.0,José Raúl Baena Urdiales,1989.0,2016,27.0
+25865.0,José Romero Urtasun,1977.0,2010,33.0
+6929.0,José Vicente Gómez Umpiérrez,1915.0,2018,103.0
+18404.0,José Ángel Crespo Rincón,1987.0,2016,29.0
+6688.0,José Ángel Gómez Campaña,1993.0,2020,27.0
+6705.0,José Ángel Valdés Díaz,1938.0,2020,82.0
+6852.0,Jozabed Sánchez Ruiz,1991.0,2019,28.0
+5551.0,João Miranda de Souza Filho,1984.0,2014,30.0
+7005.0,João Pedro Cavaco Cancelo,1994.0,2017,23.0
+25881.0,Juan Antonio Rodríguez Villamuela,1982.0,2016,34.0
+24255.0,Juan Carlos Martín Corral,1988.0,2016,28.0
+6559.0,Juan Carlos Pérez López,1990.0,2018,28.0
+15602.0,Juan Carlos Valerón Santana,1975.0,2016,41.0
+24744.0,Juan Daniel Forlín,1988.0,2013,25.0
+24234.0,Juan Domínguez Lamas,1990.0,2016,26.0
+27521.0,Juan Emmanuel Culio,1983.0,2016,33.0
+26023.0,Juan Francisco García García,1976.0,2016,40.0
+24166.0,Juan Francisco Martínez Modesto,1980.0,2021,41.0
+6738.0,Juan Francisco Moreno Fuertes,1988.0,2019,31.0
+6375.0,Juan Francisco Torres Belén,1985.0,2019,34.0
+20519.0,Juan Gutiérrez Moreno,1976.0,2009,33.0
+26776.0,Juan Isaac Cuenca López,,2017,
+25870.0,Juan Jesús Calatayud Sánchez,1979.0,2011,32.0
+25883.0,Juan Jesús Gutiérrez Robles,1980.0,2011,31.0
+3294.0,Juan Manuel Mata García,1988.0,2011,23.0
+26440.0,Juan Manuel Ortiz Palazón,1982.0,2013,31.0
+27347.0,Juan Manuel Vargas Risco,1983.0,2016,33.0
+6695.0,Juan Miguel Jiménez López,1993.0,2021,28.0
+23802.0,Juan Muñoz Muñoz,1995.0,2016,21.0
+6563.0,Juan Pablo Añor Acosta,1993.0,2018,25.0
+26228.0,Juan Pablo Colinas Ferreras,1978.0,2012,34.0
+6572.0,Juan Pedro Ramírez López,1991.0,2019,28.0
+4741.0,Juan Rafael Fuentes Hernández,1965.0,2017,52.0
+6861.0,Juan Torres Ruiz,1989.0,2018,29.0
+26195.0,Juan Valera Espín,1984.0,2015,31.0
+26425.0,Juan Ángel Albín Leites,1986.0,2013,27.0
+25863.0,Juliano Haus Belletti,1976.0,2007,31.0
+26018.0,Julien Escudé,1979.0,2012,33.0
+10609.0,Jérémy Mathieu,1983.0,2017,34.0
+19677.0,Karim Benzema,1987.0,2021,34.0
+6401.0,Kevin Gameiro,1987.0,2021,34.0
+5597.0,Keylor Navas Gamboa,1986.0,2018,32.0
+20016.0,Kléper Laveran Lima Ferreira,,2016,
+26479.0,Koikili Lertxundi Del Campo,1980.0,2011,31.0
+23800.0,Laureano Sanabria Ruiz,1985.0,2017,32.0
+6761.0,Leonardo Carrilho Baptistão,1992.0,2019,27.0
+25922.0,Leonardo Daniel Ponzio,1982.0,2012,30.0
+15071.0,Lilian Thuram,1972.0,2008,36.0
+5503.0,Lionel Andrés Messi Cuccittini,1987.0,2021,34.0
+27480.0,Lucas Alfonso Orbán Alegre,1989.0,2016,27.0
+6849.0,Lucas Digne,1993.0,2018,25.0
+5484.0,Lucas Hernández Pi,1996.0,2019,23.0
+6732.0,Lucas Pérez Martínez,1998.0,2021,23.0
+5200.0,Lucas Vázquez Iglesias,1991.0,2021,30.0
+6744.0,Luciano Vietto,1993.0,2018,25.0
+25878.0,Ludovic Giuly,1976.0,2007,31.0
+7782.0,Luis Alberto Romero Alconchel,1992.0,2016,24.0
+5246.0,Luis Alberto Suárez Díaz,1997.0,2021,24.0
+26120.0,Luis Amaranto Perea Mosquera,1959.0,2012,53.0
+6734.0,Luis Carlos Correia Pinto,1985.0,2019,34.0
+23916.0,Luis García Fernández,1981.0,2012,31.0
+6561.0,Luis Hernández Rodríguez,1989.0,2018,29.0
+26085.0,Luis Prieto Zalbidegoitia,1979.0,2010,31.0
+5463.0,Luka Modrić,1985.0,2021,36.0
+25943.0,Luís Fabiano Clemente,1980.0,2011,31.0
+20070.0,Luís Miguel Brito Garcia Monteiro,1980.0,2012,32.0
+3109.0,Malcom Filipe Silva de Oliveira,1997.0,2019,22.0
+23924.0,Mamadou Sylla Diallo,1994.0,2016,22.0
+6724.0,Manuel Agudo Durán,1986.0,2021,35.0
+6632.0,Manuel Alejandro García Sánchez,1986.0,2021,35.0
+24508.0,Manuel Castellano Castro,1995.0,2017,22.0
+27457.0,Manuel Fernández Muñíz,1914.0,2016,102.0
+26665.0,Manuel Jesús Arana Rodríguez,1938.0,2012,74.0
+26254.0,Manuel Jesús Ortiz Toribio,1984.0,2014,30.0
+26209.0,Manuel Pablo García Díaz,1976.0,2016,40.0
+6743.0,Manuel Rolando Iturra Urrutia,1984.0,2016,32.0
+6771.0,Manuel Trigueros Muñoz,1928.0,2021,93.0
+24507.0,Manuel del Moral Fernández,1914.0,2015,101.0
+7068.0,Marc Bartra Aregall,1991.0,2021,30.0
+26807.0,Marc Bertrán Vilanova,1982.0,2014,32.0
+17620.0,Marc Cucurella Saseta,1998.0,2021,23.0
+6866.0,Marc Roca Junqué,1996.0,2020,24.0
+26163.0,Marc Torrejón Moya,1986.0,2012,26.0
+20055.0,Marc-André ter Stegen,1992.0,2021,29.0
+27341.0,Marcelo Alfonso Díaz Rojas,1986.0,2017,31.0
+5552.0,Marcelo Vieira da Silva Júnior,1988.0,2021,33.0
+7948.0,Marco Andreolli,1986.0,2016,30.0
+5719.0,Marco Asensio Willemsen,1996.0,2021,25.0
+25426.0,Marco Gastón Ruben Rodríguez,1986.0,2012,26.0
+27184.0,Marcos Alberto Angeleri,1983.0,2016,33.0
+20135.0,Marcos Antonio Senna da Silva,1953.0,2012,59.0
+6840.0,Marcos Llorente Moreno,2004.0,2021,17.0
+26057.0,Mariano Andrés Pernía,1977.0,2009,32.0
+21210.0,Mariano Ferreira Filho,1986.0,2017,31.0
+26617.0,Mario Bermejo Castanedo,1978.0,2014,36.0
+6772.0,Mario Gaspar Pérez Martínez,1989.0,2021,32.0
+6790.0,Mario Hermoso Canseco,1995.0,2021,26.0
+23488.0,Mario Suárez Mata,1987.0,2017,30.0
+25908.0,Mark Dennis González Hoffmann,1984.0,2009,25.0
+19296.0,Mark van Bommel,1977.0,2006,29.0
+6633.0,Markel Bergara Larrañaga,1986.0,2018,32.0
+6390.0,Markel Susaeta Laskurain,1987.0,2019,32.0
+6698.0,Marko Dmitrović,1992.0,2020,28.0
+4447.0,Martin Braithwaite Christensen,1987.0,2021,34.0
+6618.0,Martín Aguirregabiria Padilla,1996.0,2021,25.0
+19288.0,Martín Gastón Demichelis,1980.0,2013,33.0
+6593.0,Martín Montoya Torralbo,1991.0,2018,27.0
+5456.0,Mateo Kovačić,1994.0,2018,24.0
+7034.0,Mateo Pablo Musacchio,1990.0,2017,27.0
+4418.0,Matheus Dória Macedo,1994.0,2016,22.0
+3240.0,Mathew Ryan,1992.0,2016,24.0
+18867.0,Matías Nahuel Leiva Esquivel,1999.0,2018,19.0
+27463.0,Mauricio Andrés Cuero Castillo,1987.0,2016,29.0
+7692.0,Mauricio Lemos Merladet,1995.0,2018,23.0
+26715.0,Maurizio Lanzaro,1982.0,2012,30.0
+6837.0,Mauro Javier Dos Santos,1989.0,2017,28.0
+6863.0,Mauro Wilney Arambarri Rosa,1995.0,2021,26.0
+6297.0,Maximiliano Gómez González,1994.0,2021,27.0
+26124.0,Maximiliano Rubén Rodríguez,1988.0,2010,22.0
+26613.0,Maxwell Scherrer Cabelino Andrade,1981.0,2012,31.0
+6745.0,Mehdi Lacen,1984.0,2016,32.0
+3496.0,Mesut Özil,1988.0,2013,25.0
+6356.0,Michael Krohn-Dehli,1983.0,2018,35.0
+11301.0,Miguel Alfonso Herrero Javaloyas,1988.0,2021,33.0
+24313.0,Miguel Flaño Bezunartea,1984.0,2017,33.0
+16478.0,Miguel Marcos Madera,1985.0,2014,29.0
+6878.0,Miguel Torres Gómez,1986.0,2016,30.0
+23991.0,Miguel Ángel De las Cuevas Barberá,1986.0,2017,31.0
+26432.0,Miguel Ángel García Pérez Roldán,1980.0,2015,35.0
+6602.0,Miguel Ángel Guerrero Martín,1990.0,2020,30.0
+25875.0,Miguel Ángel Lozano Ayala,1978.0,2009,31.0
+7069.0,Miguel Ángel Moyà Rumbo,1984.0,2018,34.0
+26449.0,Mikel Aranburu Eizagirre,1979.0,2012,33.0
+6789.0,Mikel Balenziaga Oruesagasti,1988.0,2021,33.0
+16622.0,Mikel González de Martín Martínez,1985.0,2016,31.0
+3042.0,Mikel Merino Zazón,1996.0,2021,25.0
+6685.0,Mikel Oyarzabal Ugarte,1997.0,2021,24.0
+6656.0,Mikel Rico Moreno,1984.0,2021,37.0
+6389.0,Mikel San José Domínguez,1989.0,2019,30.0
+6667.0,Mikel Vesga Arruti,1993.0,2021,28.0
+6947.0,Miralem Pjanić,1990.0,2021,31.0
+11675.0,Moisés Gómez Bordonado,1994.0,2021,27.0
+26162.0,Moisés Hurtado Pérez,1981.0,2012,31.0
+39073.0,Moriba Kourouma Kourouma,2003.0,2021,18.0
+6626.0,Mubarak Wakaso,1990.0,2020,30.0
+6616.0,Munir El Haddadi Mohamed,1995.0,2021,26.0
+6922.0,Míchel Macedo Rocha Machado,1990.0,2018,28.0
+6608.0,Nabil El Zhar,1986.0,2019,33.0
+27250.0,Nabil Ghilas,1990.0,2016,26.0
+26689.0,Nauzet Alemán Viera,1985.0,2016,31.0
+6901.0,Nemanja Maksimović,1995.0,2021,26.0
+6796.0,Nemanja Radoja,1993.0,2021,28.0
+4320.0,Neymar da Silva Santos Junior,1992.0,2017,25.0
+26685.0,Nicolás Ladislao Fedor Flores,1985.0,2016,31.0
+7909.0,Nicolás Martín Pareja,1984.0,2017,33.0
+6590.0,Norberto Murara Neto,1989.0,2021,32.0
+3302.0,Nordin Amrabat,1987.0,2018,31.0
+26589.0,Nélson Augusto Tomar Marcos,1983.0,2014,31.0
+6374.0,Nélson Cabral Semedo,1993.0,2020,27.0
+11388.0,Néstor Alejandro Araújo Razo,1991.0,2021,30.0
+25980.0,Néstor Fabián Canobbio Bentaberry,1980.0,2010,30.0
+16332.0,Ognjen Vranješ,1989.0,2016,27.0
+6692.0,Oier Olazábal Paredes,1989.0,2019,30.0
+23944.0,Oier Sanjurjo Mate,1986.0,2021,35.0
+25873.0,Oleguer Presas Renom,1980.0,2008,28.0
+18398.0,Omar Mascarell González,1993.0,2016,23.0
+26067.0,Oriol Lozano Farrán,1981.0,2010,29.0
+27243.0,Oriol Riera Magem,1986.0,2017,31.0
+5477.0,Ousmane Dembélé,1997.0,2021,24.0
+6763.0,Pablo Daniel Piatti,1989.0,2018,29.0
+6764.0,Pablo Fornals Malla,1996.0,2019,23.0
+4711.0,Pablo Hernández Domínguez,1985.0,2016,31.0
+26117.0,Pablo Ibáñez Tébar,1981.0,2010,29.0
+26086.0,Pablo Orbaiz Lesaka,1979.0,2010,31.0
+25889.0,Pablo Pinillos Caro,1974.0,2010,36.0
+23838.0,Pablo Pérez Rodríguez,1993.0,2016,23.0
+6720.0,Pablo Sarabia García,1992.0,2019,27.0
+21399.0,Pablo Ínsua Blanco,1951.0,2021,70.0
+6867.0,Papa Kouly Diop,1986.0,2020,34.0
+9246.0,Patrick Ebert,1987.0,2016,29.0
+6892.0,Pau Francisco Torres,1997.0,2021,24.0
+6792.0,Pau López Sabata,1994.0,2019,25.0
+26502.0,Paulo Assunção da Silva,1966.0,2013,47.0
+7907.0,Pedro Bigas Rigo,1990.0,2019,29.0
+3958.0,Pedro Eliezer Rodríguez Ledesma,1987.0,2015,28.0
+30486.0,Pedro González López,1912.0,2021,109.0
+6907.0,Pedro León Sánchez Gil,1986.0,2020,34.0
+6787.0,Pedro López Muñoz,1983.0,2021,38.0
+19577.0,Pedro Manuel Munitis Álvarez,1970.0,2012,42.0
+26081.0,Pedro Mario Álvarez Abrante,1982.0,2013,31.0
+6733.0,Pedro Mosquera Parada,1988.0,2021,33.0
+6801.0,Pedro Pablo Hernández,1999.0,2018,19.0
+26657.0,Pedro Ríos Maestre,1981.0,2013,32.0
+6928.0,Pedro Taunausú Domínguez Placeres,,2018,
+6565.0,Pere Pons Riera,1993.0,2021,28.0
+26123.0,Peter Luccin,1979.0,2009,30.0
+27346.0,Petros Matheus dos Santos Araújo,1989.0,2017,28.0
+3501.0,Philippe Coutinho Correia,1971.0,2021,50.0
+25876.0,Pierre Achille Webó Kouamo,1982.0,2011,29.0
+27526.0,Rachid Aït-Atmane,1993.0,2016,23.0
+3445.0,Radamel Falcao García Zárate,1986.0,2013,27.0
+6998.0,Rafael Alcântara do Nascimento,1993.0,2020,27.0
+24614.0,Rafael López Gómez,1985.0,2014,29.0
+5558.0,Rafael Márquez Álvarez,1979.0,2010,31.0
+19724.0,Rafael van der Vaart,1983.0,2016,33.0
+24127.0,Ramon Olamilekan Azeez,1992.0,2020,28.0
+5485.0,Raphaël Varane,1993.0,2021,28.0
+6727.0,Raúl Albentosa Redal,1988.0,2018,30.0
+7030.0,Raúl Albiol i Tortajada,1985.0,2021,36.0
+6601.0,Raúl García Carnero,1989.0,2020,31.0
+6391.0,Raúl García Escudero,1986.0,2021,35.0
+15607.0,Raúl González Blanco,1977.0,2010,33.0
+7905.0,Raúl Lizoáin Cruz,1991.0,2016,25.0
+26667.0,Raúl Rodríguez Navarro,1987.0,2014,27.0
+6693.0,Raúl Rodríguez Navas,1988.0,2021,33.0
+26109.0,Raúl Tamudo Montero,1977.0,2013,36.0
+26015.0,Renato Dirnei Florencio,1979.0,2011,32.0
+3160.0,Rene Krhin,1990.0,2016,26.0
+24841.0,Ricard Puig Martí,1999.0,2021,22.0
+10868.0,Ricardo Jorge Luz Horta,1994.0,2016,22.0
+25912.0,Ricardo López Felipe,1971.0,2011,40.0
+19454.0,Ricardo Miguel Moreira da Costa,1981.0,2016,35.0
+27348.0,Ricky van Wolfswinkel,1989.0,2016,27.0
+18721.0,Robert Ibáñez Castro,1993.0,2019,26.0
+23974.0,Roberto Antonio Correa Silva,1976.0,2016,40.0
+24686.0,Roberto Canella Suárez,1988.0,2016,28.0
+6571.0,Roberto Jiménez Gago,1986.0,2020,34.0
+6569.0,Roberto José Rosales Altuve,1988.0,2020,32.0
+27054.0,Roberto Lago Soto,1985.0,2016,31.0
+6914.0,Roberto Román Triguero,1985.0,2017,32.0
+26009.0,Roberto Soldado Rillo,1985.0,2021,36.0
+6807.0,Roberto Suárez Pier,1995.0,2021,26.0
+23947.0,Roberto Torres Morales,1989.0,2021,32.0
+26848.0,Roberto Trashorras Gayoso,1981.0,2016,35.0
+6765.0,Rodrigo Hernández Cascante,1996.0,2019,23.0
+7797.0,Rodrigo Javier De Paul,1994.0,2016,22.0
+5718.0,Rodrigo Moreno Machado,1996.0,2020,24.0
+6684.0,Roger Martí Salvador,1991.0,2021,30.0
+32480.0,Ronald Federico Araújo da Silva,1999.0,2021,22.0
+25879.0,Ronaldo de Assis Moreira,1980.0,2008,28.0
+26783.0,Roque Luis Santa Cruz Cantero,1981.0,2016,35.0
+3610.0,Roque Mesa Quevedo,1989.0,2021,32.0
+11300.0,Rubén Alcaraz Jiménez,1991.0,2021,30.0
+6795.0,Rubén Blanco Veiga,1995.0,2020,25.0
+6832.0,Rubén Castro Martín,1980.0,2018,38.0
+6612.0,Rubén Duarte Sánchez,1995.0,2021,26.0
+23943.0,Rubén García Santos,1993.0,2021,28.0
+26068.0,Rubén González Rocha,1982.0,2013,31.0
+25921.0,Rubén Gracia Calmache,1981.0,2016,35.0
+6730.0,Rubén Iván Martínez Andrade,1964.0,2018,54.0
+6899.0,Rubén Pardo Gutiérrez,1992.0,2019,27.0
+6710.0,Rubén Peña Jiménez,1991.0,2020,29.0
+6680.0,Rubén Rochina Naixes,1991.0,2020,29.0
+6599.0,Rubén Salvador Pérez Del Mármol,1989.0,2020,31.0
+6613.0,Rubén Sobrino Pozuelo,1992.0,2021,29.0
+6592.0,Rúben Miguel Nunes Vezo,1994.0,2021,27.0
+10727.0,Răzvan Dincă Raț,1981.0,2016,35.0
+6666.0,Sabin Merino Zuloaga,1992.0,2019,27.0
+24072.0,Salvador Sevilla López,1984.0,2020,36.0
+5566.0,Sami Khedira,1987.0,2015,28.0
+6829.0,Samuel Castillejo Azuaga,1995.0,2018,23.0
+16335.0,Samuel Chimerenka Chukwueze,1999.0,2021,22.0
+19298.0,Samuel Eto''o Fils,,2009,
+6783.0,Samuel García Sánchez,1990.0,2018,28.0
+5492.0,Samuel Yves Umtiti,1993.0,2021,28.0
+3508.0,Sandro Ramírez Castillo,1995.0,2020,25.0
+11386.0,Santiago Cazorla González,1992.0,2020,28.0
+6594.0,Santiago Mina Lorenzo,1995.0,2021,26.0
+27403.0,Santiago Vergini,1988.0,2016,28.0
+26434.0,Santiago Wilmer Acasiete Ariadela,1977.0,2011,34.0
+24070.0,Saúl Berjón Pérez,1986.0,2016,30.0
+6381.0,Saúl Ñíguez Esclapez,1994.0,2021,27.0
+7154.0,Sebastián Carlos Cristóforo Pepe,1993.0,2020,27.0
+3236.0,Sergi Darder Moll,1993.0,2020,27.0
+6804.0,Sergi Gómez Solà,1992.0,2019,27.0
+6379.0,Sergi Roberto Carnicer,1992.0,2021,29.0
+21881.0,Sergino Dest,2000.0,2021,21.0
+6755.0,Sergio Asenjo Andrés,1989.0,2021,32.0
+5203.0,Sergio Busquets i Burgos,1988.0,2021,33.0
+6673.0,Sergio Canales Madrazo,1991.0,2021,30.0
+6700.0,Sergio Enrich Ametller,,2020,
+6718.0,Sergio Escudero Palomo,1989.0,2021,32.0
+8167.0,Sergio Ezequiel Araújo,1992.0,2016,24.0
+25969.0,Sergio Fernández González,1977.0,2012,35.0
+6767.0,Sergio García De La Fuente,1983.0,2019,36.0
+6742.0,Sergio Gontán Gallardo,1991.0,2019,28.0
+26206.0,Sergio González Soriano,1976.0,2010,34.0
+17027.0,Sergio Guardiola Navarro,1991.0,2021,30.0
+3237.0,Sergio Leonel Agüero del Castillo,1988.0,2011,23.0
+6657.0,Sergio León Limones,1989.0,2021,32.0
+26444.0,Sergio Martínez Ballesteros,1975.0,2013,38.0
+6682.0,Sergio Postigo Redondo,1988.0,2021,33.0
+5201.0,Sergio Ramos García,1986.0,2021,35.0
+6823.0,Sergio Rico González,1995.0,2018,23.0
+6904.0,Sergio Sánchez Ortega,1986.0,2015,29.0
+6884.0,Sergio Álvarez Conde,1986.0,2018,32.0
+13107.0,Sergio Álvarez Díaz,1992.0,2020,28.0
+20169.0,Seydou Kéita,1980.0,2012,32.0
+3638.0,Shkodran Mustafi,1992.0,2016,24.0
+6777.0,Sidnei Rechel da Silva Júnior,1989.0,2019,30.0
+5534.0,Simon Thorup Kjær,1989.0,2019,30.0
+7170.0,Simone Verdi,1992.0,2016,24.0
+27122.0,Simão Mate,1988.0,2016,28.0
+19765.0,Simão Pedro Fonseca Sabrosa,1979.0,2014,35.0
+26189.0,Sisinio González Martínez,1986.0,2014,28.0
+18724.0,Sofiane Feghouli,1989.0,2016,27.0
+6798.0,Stanislav Lobotka,1994.0,2020,26.0
+6376.0,Stefan Savić,1991.0,2021,30.0
+23416.0,Stefan Šćepović,1990.0,2016,26.0
+5737.0,Steven N''Kemboanza Mike Christopher Nzonzi,1988.0,2018,30.0
+25854.0,Sylvio Mendes Campos Junior,1974.0,2009,35.0
+25859.0,Sérgio Paulo Barbosa Valente,1980.0,2016,36.0
+5687.0,Takashi Inui,1988.0,2020,32.0
+31090.0,Takefusa Kubo,2001.0,2021,20.0
+5208.0,Thiago Alcântara do Nascimento,1991.0,2013,22.0
+4325.0,Thiago Motta,1982.0,2007,25.0
+3509.0,Thibaut Courtois,1992.0,2021,29.0
+15516.0,Thierry Henry,1977.0,2010,33.0
+26775.0,Thievy Guivane Bifouma Koulossa,1992.0,2016,24.0
+6383.0,Thomas Teye Partey,1993.0,2020,27.0
+6332.0,Thomas Vermaelen,1985.0,2019,34.0
+23785.0,Théo Bongonda Mbul''Ofeko Batombo,,2017,
+20669.0,Tiago Cardoso Mendes,1981.0,2016,35.0
+7900.0,Tiago Manuel Dias Correia,1990.0,2019,29.0
+10476.0,Timothée Kolodziejczak,1991.0,2016,25.0
+6622.0,Tomás Pina Isla,1987.0,2021,34.0
+19731.0,Tomáš Ujfaluši,1978.0,2011,33.0
+11541.0,Tomáš Vaclík,1989.0,2020,31.0
+5574.0,Toni Kroos,1990.0,2021,31.0
+16338.0,Uche Henry Agbo,1995.0,2017,22.0
+6598.0,Unai Bustinza Martínez,1992.0,2020,28.0
+6397.0,Unai Núñez Gestoso,1997.0,2021,24.0
+11748.0,Unai Simón Mendibil,1997.0,2021,24.0
+26100.0,Ustaritz Aldekoaotalora Astarloa,1983.0,2012,29.0
+25872.0,Valmiro Lópes Rocha,1981.0,2012,31.0
+6625.0,Vicente Guaita Panadero,1987.0,2018,31.0
+3497.0,Vicente Iborra De La Fuente,1988.0,2021,33.0
+18395.0,Vinícius José Paixão de Oliveira Júnior,2000.0,2021,21.0
+6619.0,Vitorino Gabriel Pacheco Antunes,1987.0,2019,32.0
+6659.0,Víctor Camarasa Ferrando,1994.0,2020,26.0
+23791.0,Víctor Casadesús Castaño,1985.0,2016,31.0
+24133.0,Víctor David Díaz Miguel,1988.0,2021,33.0
+27241.0,Víctor Guillermo Álvarez Delgado,1993.0,2016,23.0
+6615.0,Víctor Laguardia Cisneros,1989.0,2021,32.0
+6841.0,Víctor Machín Pérez,1989.0,2020,31.0
+15893.0,Víctor Rodríguez Romero,1989.0,2017,28.0
+6752.0,Víctor Ruíz Torre,1989.0,2021,32.0
+6758.0,Víctor Sánchez Mata,1987.0,2020,33.0
+20176.0,Víctor Valdés Arribas,1982.0,2014,32.0
+16426.0,Wanderson Maciel Sousa Campos,1994.0,2016,22.0
+26669.0,Weligton Róbson Pena de Oliveira,1979.0,2016,37.0
+5214.0,William Silva de Carvalho,1992.0,2021,29.0
+6721.0,Willian José da Silva,1991.0,2021,30.0
+20133.0,Xabier Alonso Olano,1981.0,2014,33.0
+6788.0,Xabier Etxeita Gorritxategi,1987.0,2020,33.0
+27462.0,Xabier Iruretagoiena Aranzamendi,1986.0,2016,30.0
+6690.0,Xabier Prieto Argarate,1983.0,2018,35.0
+20131.0,Xavier Hernández Creus,1980.0,2015,35.0
+24162.0,Xavier Torres Buigues,1986.0,2017,31.0
+5633.0,Yannick Ferreira Carrasco,1993.0,2021,28.0
+6785.0,Yassine Bounou,1991.0,2021,30.0
+6877.0,Yeray Álvarez López,1995.0,2021,26.0
+8523.0,Yevhen Konoplyanka,1989.0,2016,27.0
+10612.0,Yoel Rodríguez Oterino,1988.0,2017,29.0
+27109.0,Youssef El-Arabi,1987.0,2016,29.0
+6301.0,Youssef En-Nesyri,1997.0,2021,24.0
+3023.0,Yuri Berchiche Izeta,1990.0,2021,31.0
+6725.0,Zakaria Bakkali,1996.0,2018,22.0
+3672.0,Zlatan Ibrahimović,1981.0,2010,29.0
+6647.0,Zouhair Feddal,1989.0,2018,29.0
+20215.0,Álvaro Arbeloa Coca,1983.0,2016,33.0
+26723.0,Álvaro Cejudo Carmona,1984.0,2017,33.0
+27402.0,Álvaro Daniel Pereira Barragán,1985.0,2016,31.0
+6762.0,Álvaro González Soberón,1990.0,2019,29.0
+25913.0,Álvaro Luiz Maior de Aquino,1977.0,2008,31.0
+6736.0,Álvaro Medrán Just,1994.0,2018,24.0
+20542.0,Álvaro Negredo Sánchez,1984.0,2021,37.0
+26190.0,Álvaro Rubio Robles,1979.0,2014,35.0
+24143.0,Álvaro Vadillo Cifuentes,1994.0,2020,26.0
+24035.0,Álvaro Vázquez García,2000.0,2016,16.0
+25984.0,Ángel Domingo López Ruano,1981.0,2016,35.0
+2995.0,Ángel Fabián Di María Hernández,1980.0,2014,34.0
+26217.0,Ángel Javier Arizmendi de Lucas,1984.0,2011,27.0
+26020.0,Ángel Lafita Castillo,1984.0,2016,32.0
+6611.0,Ángel Luis Rodríguez Díaz,1987.0,2021,34.0
+6377.0,Ángel Martín Correa,1995.0,2021,26.0
+26160.0,Ángel Martínez Cervera,1986.0,2009,23.0
+24144.0,Ángel Montoro Sánchez,1988.0,2021,33.0
+25824.0,Ángel Trujillo Canorea,1987.0,2016,29.0
+5504.0,Éver Maximiliano David Banega,1988.0,2020,32.0
+6392.0,Íñigo Lekue Martínez,1991.0,2021,30.0
+26573.0,Íñigo López Montaña,1982.0,2015,33.0
+6665.0,Íñigo Martínez Berridi,1991.0,2021,30.0
+12021.0,Óliver Torres Muñoz,1994.0,2021,27.0
+5598.0,Óscar Esau Duarte Gaitán,1989.0,2021,32.0
+43728.0,Óscar Mingueza García,2003.0,2021,18.0
+11296.0,Óscar Plano Pedreño,1991.0,2021,30.0
+26137.0,Óscar Serrano Rodriguez,1981.0,2010,29.0
+6649.0,Óscar de Marcos Arana,1989.0,2021,32.0

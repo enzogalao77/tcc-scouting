@@ -1,0 +1,4 @@
+cluster_id,cluster_nome,gk_save_pct,gk_goals_conceded_per90,gk_shots_faced_per90,passes_per90,pass_completion_pct
+0,GK_Defensor,13.0918,0.0,7.9902,28.6473,53.7645
+1,GK_Baixa_Atividade,14.1956,0.0,7.3258,32.275,70.9419
+2,GK_Jogador,0.0,0.0,0.0735,37.6555,66.74
