@@ -38,6 +38,10 @@ import umap
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler
 
+# Garante que os scores refinados estejam atualizados antes de rodar
+import refine_scores as _refine
+_refine.main()
+
 warnings.filterwarnings("ignore")
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -74,11 +78,30 @@ OUTFIELD_FEATURES = [
 ]
 
 CLUSTER_COLORS = {
-    "Finalizador":  "#E63946",
-    "Criador":      "#FF9800",
-    "Controlador":  "#2196F3",
-    "Defensivo":    "#4CAF50",
-    "Zagueiro":     "#9C27B0",
+    # Módulo A — Atacantes (vermelhos/laranjas)
+    "A1_Finalizador_Puro":     "#E63946",
+    "A2_9_Associativo":        "#FF6B35",
+    "A3_Ala_Finalizadora":     "#FF9800",
+    "A4_Ala_Profundidade":     "#FFC107",
+    "A5_Atacante_Transicao":   "#FF5722",
+    "A6_10_Classico":          "#E91E63",
+    # Módulo B — Meias (azuis)
+    "B1_Meia_Ruptura":         "#2196F3",
+    "B2_Organizador_Classico": "#03A9F4",
+    "B3_Box_to_Box":           "#00BCD4",
+    "B4_Meia_Shadow":          "#3F51B5",
+    "B5_Volante_Ancora":       "#9C27B0",
+    "B6_Pivo_Tecnico":         "#673AB7",
+    # Módulo C — Defensivos (verdes/neutros)
+    "C1_Zagueiro_Saida":       "#4CAF50",
+    "C2_Zagueiro_Marcacao":    "#8BC34A",
+    "C3_Libero_Moderno":       "#CDDC39",
+    "C4_Lateral_Ofensivo":     "#009688",
+    "C5_Lateral_Defensivo":    "#607D8B",
+    "C6_Zagueiro_Cobertura":   "#795548",
+    # Fallback para clusters com nomes inesperados
+    "Misto_0": "#AAAAAA", "Misto_1": "#BBBBBB", "Misto_2": "#CCCCCC",
+    "Misto_3": "#DDDDDD", "Misto_4": "#EEEEEE", "Misto_5": "#999999",
 }
 
 
@@ -509,7 +532,7 @@ def gerar_html(df, top_talentos):
     # ---- Modo 1: COLORIDO POR CLUSTER (sempre visível no início) ----
 
     for cluster_name, group in df.groupby("cluster_nome"):
-        color = CLUSTER_COLORS.get(cluster_name, "#888")
+        color = CLUSTER_COLORS.get(cluster_name, "#888888")
 
         # Filtra referências e top talentos para separar visualmente
         is_ref   = group["player"] == group["ref_player"]

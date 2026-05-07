@@ -1,39 +1,65 @@
 """
-find_undervalued_talents.py
+find_undervalued_talents.py  (v4.0)
 
-Identifica talentos subvalorizados na La Liga usando métricas avançadas.
+Identifica talentos subvalorizados na La Liga usando o talent_score
+da Camada 3 (TalentDetector) do pipeline de clustering.
 
-Lógica de subvalorização:
-  Um jogador é considerado subvalorizado quando apresenta alto desempenho
-  relativo à sua exposição (minutos jogados) e ao prestígio do clube.
-  Jogadores em grandes clubes (Barcelona, Real Madrid, Atlético Madrid)
-  são considerados "valorizados" por padrão e recebem um fator
-  de penalização no score de subvalorização.
+Logica de subvalorizacao:
+  undervalued_score = talent_score * club_factor
 
-Score de subvalorização = performance_percentile × club_factor
-  - performance_percentile: onde o jogador está dentro da sua posição (0–1)
-  - club_factor: premia quem performa bem em clubes menores
-  Nota: todas as métricas são per 90 minutos, logo minutos jogados não
-  afeta o score — jogadores já estão normalizados por exposição.
+  talent_score: z-score intra-cluster nas KEY_FEATURES do arquetipo
+    > +1.5 = talento raro   |  > +1.0 = destaque claro
+    > +0.5 = acima da media |  0±0.5  = jogador medio
+
+  club_factor: premia quem performa bem em clubes menores
+    Jogadores em elite (Barcelona, Real Madrid, Atletico Madrid)
+    recebem fator 0.65 — sao considerados "valorizados" por padrao.
+
+  Todas as metricas sao per 90 min (exposicao ja normalizada).
 """
+import sys
 import csv
-from collections import defaultdict
+import io
+
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 
 # ---------------------------------------------------------------------------
 # Config
 # ---------------------------------------------------------------------------
-MIN_MINUTES = 300          # mínimo de minutos para ser considerado
-MAX_AGE = 23               # idade máxima para ranking de jovens talentos
-ELITE_CLUBS = {
-    'Barcelona', 'Real Madrid', 'Atlético Madrid',
-}
-ELITE_PENALTY = 0.65       # fator aplicado a jogadores de clubes elite
+MIN_MINUTES  = 300
+MAX_AGE      = 23
+ELITE_CLUBS  = {'Barcelona', 'Real Madrid', 'Atletico Madrid', 'Atlético Madrid'}
+ELITE_PENALTY = 0.65
+
+CLUSTER_ORDER = [
+    'A1_Finalizador_Puro',
+    'A2_9_Associativo',
+    'A3_Ala_Finalizadora',
+    'A4_Ala_Profundidade',
+    'A5_Atacante_Transicao',
+    'A6_10_Classico',
+    'B1_Meia_Ruptura',
+    'B2_Organizador_Classico',
+    'B3_Box_to_Box',
+    'B4_Meia_Shadow',
+    'B5_Volante_Ancora',
+    'B6_Pivo_Tecnico',
+    'C1_Zagueiro_Saida',
+    'C2_Zagueiro_Marcacao',
+    'C3_Libero_Moderno',
+    'C4_Lateral_Ofensivo',
+    'C5_Lateral_Defensivo',
+    'C6_Zagueiro_Cobertura',
+    'GK_Defensor',
+    'GK_Jogador',
+    'GK_Baixa_Atividade',
+]
 
 # ---------------------------------------------------------------------------
-# Load age data
+# Carrega dados de idade
 # ---------------------------------------------------------------------------
-age_lookup = {}   # player_id (int) -> age_at_last_season (int)
-birth_lookup = {} # player_id (int) -> birth_year (int)
+age_lookup   = {}
+birth_lookup = {}
 with open('data/processed/player_birth_years.csv', encoding='utf-8') as f:
     for r in csv.DictReader(f):
         try:
@@ -43,91 +69,109 @@ with open('data/processed/player_birth_years.csv', encoding='utf-8') as f:
         except (ValueError, KeyError):
             pass
 
-def get_age(r):
-    try:
-        return age_lookup.get(int(float(r['player_id'])))
-    except (ValueError, TypeError):
-        return None
+def get_age(pid):
+    return age_lookup.get(pid)
 
 # ---------------------------------------------------------------------------
-# Load data
+# Carrega metricas avancadas
 # ---------------------------------------------------------------------------
 with open('data/processed/laliga_player_advanced_metrics.csv', encoding='utf-8') as f:
     all_rows = list(csv.DictReader(f))
 
-# Filtra jogadores com minutos suficientes
-rows = [r for r in all_rows if float(r['total_minutes_played']) >= MIN_MINUTES]
-print(f"Jogadores com >= {MIN_MINUTES} min: {len(rows)}")
-
-young_pids = {int(float(r['player_id'])) for r in rows
-              if get_age(r) is not None and get_age(r) <= MAX_AGE}
-print(f"Jogadores com <= {MAX_AGE} anos  : {len(young_pids)}")
+metrics_by_pid = {}
+for r in all_rows:
+    try:
+        pid = int(float(r['player_id']))
+        metrics_by_pid[pid] = r
+    except (ValueError, KeyError):
+        pass
 
 # ---------------------------------------------------------------------------
-# Compute performance percentile within position category
+# Carrega clusters + talent_score (saida de cluster_players.py v4.0)
 # ---------------------------------------------------------------------------
-categories = set(r['position_category'] for r in rows)
+cluster_by_pid      = {}   # player_id -> cluster_nome
+modulo_by_pid       = {}   # player_id -> modulo
+talent_score_by_pid = {}   # player_id -> talent_score
+talent_tier_by_pid  = {}   # player_id -> talent_tier
 
-# Para cada categoria, ranqueia por overall_score
-cat_scores = defaultdict(list)
+try:
+    with open('outputs/players_clusters.csv', encoding='utf-8') as f:
+        for r in csv.DictReader(f):
+            try:
+                pid = int(float(r['player_id']))
+                cluster_by_pid[pid]      = r.get('cluster_nome', '')
+                modulo_by_pid[pid]       = r.get('modulo', '')
+                talent_score_by_pid[pid] = float(r['talent_score']) if r.get('talent_score') else 0.0
+                talent_tier_by_pid[pid]  = r.get('talent_tier', '')
+            except (ValueError, KeyError):
+                pass
+    print(f"Clusters carregados: {len(cluster_by_pid)} jogadores")
+except FileNotFoundError:
+    print("[AVISO] outputs/players_clusters.csv nao encontrado.")
+    print("        Execute cluster_players.py primeiro.")
+    sys.exit(1)
+
+# ---------------------------------------------------------------------------
+# Filtra jogadores com minutos suficientes e cluster atribuido
+# ---------------------------------------------------------------------------
+rows = [
+    r for r in all_rows
+    if float(r['total_minutes_played']) >= MIN_MINUTES
+    and int(float(r['player_id'])) in cluster_by_pid
+]
+print(f"Jogadores com >= {MIN_MINUTES} min e cluster: {len(rows)}")
+
 for r in rows:
-    cat_scores[r['position_category']].append(float(r['overall_score']))
+    pid = int(float(r['player_id']))
+    r['cluster_nome']  = cluster_by_pid.get(pid, '')
+    r['modulo']        = modulo_by_pid.get(pid, '')
+    r['talent_score']  = talent_score_by_pid.get(pid, 0.0)
+    r['talent_tier']   = talent_tier_by_pid.get(pid, '')
+    r['age']           = get_age(pid)
+    r['birth_year']    = birth_lookup.get(pid, '')
 
-def percentile_rank(value, sorted_values):
-    """Retorna percentil do valor na lista (0–1)."""
-    n = len(sorted_values)
-    rank = sum(1 for v in sorted_values if v <= value)
-    return rank / n
-
-cat_sorted = {cat: sorted(scores) for cat, scores in cat_scores.items()}
+young_count = sum(1 for r in rows if r['age'] is not None and r['age'] <= MAX_AGE)
+print(f"Jogadores com <= {MAX_AGE} anos: {young_count}")
 
 # ---------------------------------------------------------------------------
-# Compute undervalued score
+# Club factor
 # ---------------------------------------------------------------------------
 def is_elite_club(team_str):
-    for club in team_str.split(' / '):
+    for club in str(team_str).split(' / '):
         if club.strip() in ELITE_CLUBS:
             return True
     return False
 
+# ---------------------------------------------------------------------------
+# Calcula undervalued_score = talent_score * club_factor
+# ---------------------------------------------------------------------------
 records = []
 for r in rows:
-    cat = r['position_category']
-    overall = float(r['overall_score'])
-
-    # 1. Percentil de performance dentro da categoria
-    perf_pct = percentile_rank(overall, cat_sorted[cat])
-
-    # 2. Exposure bonus removido: métricas já são per 90 min, todos igualados
-    exposure_bonus = 1.0
-
-    # 3. Club factor
+    ts          = float(r['talent_score'])
     club_factor = ELITE_PENALTY if is_elite_club(r['team']) else 1.0
-
-    # Score final de subvalorização
-    undervalued_score = round(perf_pct * club_factor, 4)
+    undervalued_score = round(ts * club_factor, 4)
 
     pid = int(float(r['player_id']))
     records.append({
         **r,
-        'performance_percentile': round(perf_pct, 4),
-        'exposure_bonus': exposure_bonus,
-        'club_factor': club_factor,
+        'club_factor':       club_factor,
         'undervalued_score': undervalued_score,
-        'is_elite_club': is_elite_club(r['team']),
-        'birth_year': birth_lookup.get(pid, ''),
+        'is_elite_club':     is_elite_club(r['team']),
+        'birth_year':        birth_lookup.get(pid, ''),
         'age_at_last_season': age_lookup.get(pid, ''),
     })
 
-# Ordena por undervalued_score decrescente
 records.sort(key=lambda r: r['undervalued_score'], reverse=True)
 
 # ---------------------------------------------------------------------------
-# Write CSV
+# Salva CSV completo
 # ---------------------------------------------------------------------------
-base_fields = list(all_rows[0].keys())
-extra_fields = ['performance_percentile', 'exposure_bonus', 'club_factor',
-                'undervalued_score', 'is_elite_club', 'birth_year', 'age_at_last_season']
+base_fields  = list(all_rows[0].keys())
+extra_fields = [
+    'cluster_nome', 'modulo', 'talent_score', 'talent_tier',
+    'club_factor', 'undervalued_score', 'is_elite_club',
+    'birth_year', 'age_at_last_season',
+]
 fieldnames = base_fields + extra_fields
 
 with open('outputs/laliga_undervalued_talents.csv', 'w', newline='', encoding='utf-8') as f:
@@ -139,74 +183,133 @@ with open('outputs/laliga_undervalued_talents.csv', 'w', newline='', encoding='u
 print(f"Arquivo laliga_undervalued_talents.csv gerado com {len(records)} jogadores.")
 
 # ---------------------------------------------------------------------------
-# Print top results per category
+# Helper de impressao
 # ---------------------------------------------------------------------------
-import sys
-sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+def print_table_header():
+    print(f"  {'Jogador':<35} {'Clube':<25} {'Min':>6} {'TalentScore':>12} {'Tier':<16} {'Und.Score':>10}")
+    print(f"  {'-'*35} {'-'*25} {'-'*6} {'-'*12} {'-'*16} {'-'*10}")
 
-print("\n" + "="*70)
-print(f"TOP TALENTOS SUBVALORIZADOS POR POSIÇÃO (idade <= {MAX_AGE})")
-print("="*70)
+def print_player_row(r):
+    name  = str(r['player'])[:34]
+    team  = str(r['team'])[:24]
+    mins  = int(float(r['total_minutes_played']))
+    ts    = float(r['talent_score'])
+    tier  = str(r['talent_tier'])[:15]
+    us    = r['undervalued_score']
+    age   = r.get('age_at_last_season', '?')
+    age_str = f"[{age}]" if age not in ('', None) else ''
+    print(f"  {name:<35} {team:<25} {mins:>6} {ts:>12.4f} {tier:<16} {us:>10}  {age_str}")
 
-non_elite_top = [r for r in records
-                 if not r['is_elite_club']
-                 and r['age_at_last_season'] not in ('', None)
-                 and int(r['age_at_last_season']) <= MAX_AGE]
+# ---------------------------------------------------------------------------
+# TOP POR CLUSTER (todos os jogadores, sem filtro de idade)
+# ---------------------------------------------------------------------------
+cluster_names_present = {r['cluster_nome'] for r in records}
+clusters_presentes = [c for c in CLUSTER_ORDER if c in cluster_names_present]
+for r in records:
+    c = r['cluster_nome']
+    if c not in CLUSTER_ORDER and c not in clusters_presentes:
+        clusters_presentes.append(c)
 
-for cat in ['forward', 'attacking_mid', 'midfielder', 'defender', 'goalkeeper']:
-    cat_top = [r for r in non_elite_top if r['position_category'] == cat][:5]
-    if not cat_top:
+nao_elite_todos = [r for r in records if not r['is_elite_club']]
+
+print("\n" + "="*80)
+print("RANKING POR CLUSTER — TODOS OS JOGADORES (excluindo elite)")
+print("="*80)
+
+for cluster in clusters_presentes:
+    sub = [r for r in nao_elite_todos if r['cluster_nome'] == cluster][:5]
+    if not sub:
         continue
-    label = {
-        'forward': 'ATACANTES',
-        'attacking_mid': 'MEIAS OFENSIVOS / PONTAS',
-        'midfielder': 'MEIO-CAMPISTAS',
-        'defender': 'DEFENSORES',
-        'goalkeeper': 'GOLEIROS',
-    }[cat]
-    print(f"\n--- {label} ---")
-    print(f"  {'Jogador':<35} {'Clube':<25} {'Min':>6} {'Perf%':>6} {'Gols/90':>8} {'xG/90':>7} {'Und.Score':>10}")
-    print(f"  {'-'*35} {'-'*25} {'-'*6} {'-'*6} {'-'*8} {'-'*7} {'-'*10}")
-    for r in cat_top:
-        name = r['player'][:34]
-        team = r['team'][:24]
-        mins = int(float(r['total_minutes_played']))
-        perf = f"{float(r['performance_percentile'])*100:.1f}%"
-        g90 = r['goals_per90']
-        x90 = r['xg_per90']
-        us = r['undervalued_score']
-        print(f"  {name:<35} {team:<25} {mins:>6} {perf:>6} {g90:>8} {x90:>7} {us:>10}")
+    n_total = sum(1 for r in records if r['cluster_nome'] == cluster)
+    print(f"\n--- {cluster} ({n_total} jogadores no cluster) ---")
+    print_table_header()
+    for r in sub:
+        print_player_row(r)
 
-print("\n" + "="*70)
-print(f"TOP 15 TALENTOS SUBVALORIZADOS GERAL (excluindo elite, idade <= {MAX_AGE})")
-print("="*70)
-print(f"\n  {'#':<3} {'Jogador':<35} {'Clube':<25} {'Posição':<20} {'Und.Score':>10} {'Perf%':>6}")
-print(f"  {'-'*3} {'-'*35} {'-'*25} {'-'*20} {'-'*10} {'-'*6}")
-for i, r in enumerate(non_elite_top[:15], 1):
-    name = r['player'][:34]
-    team = r['team'][:24]
-    pos = r['positions'][:19]
-    us = r['undervalued_score']
-    perf = f"{float(r['performance_percentile'])*100:.1f}%"
-    print(f"  {i:<3} {name:<35} {team:<25} {pos:<20} {us:>10} {perf:>6}")
+# ---------------------------------------------------------------------------
+# TOP POR CLUSTER — SO JOVENS
+# ---------------------------------------------------------------------------
+print("\n" + "="*80)
+print(f"RANKING POR CLUSTER — JOVENS (idade <= {MAX_AGE}, excluindo elite)")
+print("="*80)
 
-print("\n" + "="*70)
-print(f"TOP 10 FINALIZADORES EFICIENTES (xG Overperformance, idade <= {MAX_AGE})")
-print("="*70)
-efficient = sorted(
-    [r for r in records
-     if float(r['total_minutes_played']) >= 900
-     and int(float(r.get('shots_per90', 0) or 0) * float(r['total_minutes_played']) / 90) >= 5
-     and r['age_at_last_season'] not in ('', None)
-     and int(r['age_at_last_season']) <= MAX_AGE],
-    key=lambda r: float(r['xg_overperformance_norm']),
-    reverse=True
-)[:10]
-print(f"\n  {'Jogador':<35} {'Clube':<25} {'Gols-xG':>8} {'Gols/90':>8} {'Conv%':>7}")
-for r in efficient:
-    name = r['player'][:34]
-    team = r['team'][:24]
-    over = r['xg_overperformance']
-    g90 = r['goals_per90']
-    conv = r['goal_conversion_rate']
-    print(f"  {name:<35} {team:<25} {over:>8} {g90:>8} {conv:>7}%")
+nao_elite_jovens = [
+    r for r in records
+    if not r['is_elite_club']
+    and r['age_at_last_season'] not in ('', None)
+    and int(r['age_at_last_season']) <= MAX_AGE
+]
+
+algum = False
+for cluster in clusters_presentes:
+    sub = [r for r in nao_elite_jovens if r['cluster_nome'] == cluster][:5]
+    if not sub:
+        continue
+    algum = True
+    print(f"\n--- {cluster} ---")
+    print_table_header()
+    for r in sub:
+        print_player_row(r)
+
+if not algum:
+    print("  (Nenhum jogador jovem encontrado nos clusters)")
+
+# ---------------------------------------------------------------------------
+# LISTA GERAL — TOP 20 (todos os jogadores)
+# ---------------------------------------------------------------------------
+print("\n" + "="*80)
+print("TOP 20 GERAL — TODOS OS JOGADORES (excluindo elite)")
+print("="*80)
+print(f"\n  {'#':<3} {'Jogador':<35} {'Clube':<25} {'Cluster':<25} {'TalentScore':>12} {'Und.Score':>10}")
+print(f"  {'-'*3} {'-'*35} {'-'*25} {'-'*25} {'-'*12} {'-'*10}")
+for i, r in enumerate(nao_elite_todos[:20], 1):
+    name    = str(r['player'])[:34]
+    team    = str(r['team'])[:24]
+    cluster = str(r['cluster_nome'])[:24]
+    ts      = float(r['talent_score'])
+    us      = r['undervalued_score']
+    print(f"  {i:<3} {name:<35} {team:<25} {cluster:<25} {ts:>12.4f} {us:>10}")
+
+# ---------------------------------------------------------------------------
+# LISTA GERAL — TOP 20 JOVENS
+# ---------------------------------------------------------------------------
+print("\n" + "="*80)
+print(f"TOP 20 GERAL — JOVENS (idade <= {MAX_AGE}, excluindo elite)")
+print("="*80)
+print(f"\n  {'#':<3} {'Jogador':<35} {'Clube':<25} {'Cluster':<25} {'Idade':>5} {'TalentScore':>12} {'Und.Score':>10}")
+print(f"  {'-'*3} {'-'*35} {'-'*25} {'-'*25} {'-'*5} {'-'*12} {'-'*10}")
+for i, r in enumerate(nao_elite_jovens[:20], 1):
+    name    = str(r['player'])[:34]
+    team    = str(r['team'])[:24]
+    cluster = str(r['cluster_nome'])[:24]
+    age     = r['age_at_last_season']
+    ts      = float(r['talent_score'])
+    us      = r['undervalued_score']
+    print(f"  {i:<3} {name:<35} {team:<25} {cluster:<25} {age:>5} {ts:>12.4f} {us:>10}")
+
+# ---------------------------------------------------------------------------
+# TOP FINALIZADORES EFICIENTES (jovens, xG overperformance)
+# ---------------------------------------------------------------------------
+print("\n" + "="*80)
+print(f"TOP 10 FINALIZADORES EFICIENTES — xG Overperformance (idade <= {MAX_AGE})")
+print("="*80)
+
+jovens_com_chutes = [
+    r for r in records
+    if float(r['total_minutes_played']) >= 900
+    and r['age_at_last_season'] not in ('', None)
+    and int(r['age_at_last_season']) <= MAX_AGE
+    and int(float(r.get('shots_per90', 0) or 0) * float(r['total_minutes_played']) / 90) >= 5
+]
+jovens_com_chutes.sort(key=lambda r: float(r.get('xg_overperformance_norm', 0) or 0), reverse=True)
+
+print(f"\n  {'Jogador':<35} {'Clube':<25} {'Cluster':<25} {'Gols-xG':>8} {'Gols/90':>8} {'Conv%':>7}")
+print(f"  {'-'*35} {'-'*25} {'-'*25} {'-'*8} {'-'*8} {'-'*7}")
+for r in jovens_com_chutes[:10]:
+    name    = str(r['player'])[:34]
+    team    = str(r['team'])[:24]
+    cluster = str(r['cluster_nome'])[:24]
+    over    = r['xg_overperformance']
+    g90     = r['goals_per90']
+    conv    = r['goal_conversion_rate']
+    print(f"  {name:<35} {team:<25} {cluster:<25} {over:>8} {g90:>8} {conv:>7}%")
